@@ -28,7 +28,9 @@
         return PO.showMsg(silent ? notice : msg, silent ? 'info' : 'error', text);
       }
       PO.markActive();
-      var me = await PO.getProfile();
+      var me;
+      try { me = await PO.getProfile(); }
+      catch (e) { return PO.showMsg(silent ? notice : msg, 'error', e.message + ' Supabase 권한 설정(03_권한보완.sql)을 확인해 주세요.'); }
       location.replace(PO.safeNext(q('next'), PO.firstPage(me)));
     }
 
