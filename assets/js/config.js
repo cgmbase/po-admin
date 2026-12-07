@@ -6,7 +6,7 @@
    ===================================================================== */
 window.PO_CONFIG = Object.freeze({
   SUPABASE_URL: 'https://bqwzhleoaoxybxfozfzo.supabase.co',
-  SUPABASE_ANON_KEY: 'sb_publishable_g-r46k29s7tw6BerKQprjw_EwGJV8q',
+  SUPABASE_ANON_KEY: 'sb_publishable_g-r46k29s7tw6BerKQprjw_EwGJV8q0',
   SITE_URL: 'https://cgmbase.github.io/po-admin',     // 이 관리자 사이트 주소 (끝에 / 없이)
   PARTNER_SITE_URL: 'https://cgmbase.github.io/po',   // 거래처 사이트 주소 (거래처 비밀번호 재설정 메일용)
   FUNCTION_NAME: 'po-api',
