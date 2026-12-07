@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://t1.daumcdn.net https://*.daumcdn.net; style-src 'self'; img-src 'self' data: https://*.daumcdn.net; font-src 'self'; connect-src 'self' https://*.supabase.co wss://*.supabase.co; frame-src https://*.daum.net https://*.kakao.com; form-action 'self'; base-uri 'self'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>로그인 | CG MBASE 관리자</title>
+<link rel="stylesheet" href="assets/css/admin.css?v=20261207">
+<script src="vendor/supabase-2.118.0.js?v=20261207" defer></script>
+<script src="assets/js/config.js?v=20261207" defer></script>
+<script src="assets/js/core.js?v=20261207" defer></script>
+<script src="assets/js/pages/login.js?v=20261207" defer></script>
+</head>
+<body class="guarding">
+<div class="auth">
+<aside class="auth-side">
+  <span class="brand"><span class="brand-bar" aria-hidden="true"></span><span class="brand-name">CG MBASE</span><span class="brand-cap">관리자</span></span>
+  <div class="lead"><p class="big">발주시스템<br>관리자</p>
+    <p class="desc">관리자로 등록된 계정만 로그인할 수 있습니다. 거래처는 거래처 발주 사이트를 이용해 주세요.</p></div>
+  <p class="foot">접속 기록이 저장됩니다.</p>
+</aside>
+<main class="auth-main"><div class="auth-card">
+<h1>관리자 로그인</h1>
+<p class="msg mt" id="notice" hidden></p>
+<form id="login-form" class="stack mt-lg" novalidate>
+  <div><label class="label" for="email">이메일</label><input class="input" id="email" name="email" type="email" autocomplete="username" maxlength="254" required></div>
+  <div><label class="label" for="password">비밀번호</label><input class="input" id="password" name="password" type="password" autocomplete="current-password" maxlength="72" required></div>
+  <p class="msg" id="login-msg" hidden></p>
+  <button type="submit" class="btn btn-primary btn-lg btn-block">로그인</button>
+</form>
+<div class="divider-top mt-lg">
+  <button type="button" class="link small" id="show-reset">비밀번호를 잊으셨나요?</button>
+  <form id="reset-req" class="stack-sm mt" novalidate hidden>
+    <input class="input" name="email" type="email" placeholder="관리자 이메일" maxlength="254" aria-label="이메일" required>
+    <p class="msg" id="reset-req-msg" hidden></p>
+    <button type="submit" class="btn btn-secondary btn-block">재설정 링크 보내기</button>
+  </form>
+</div>
+</div></main>
+</div>
+</body>
+</html>
